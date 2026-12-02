@@ -103,7 +103,7 @@ const Footer = () => {
               </p>
               <p>
                 <Link
-                  href="https://langara.ca/programs-and-courses/programs/fine-arts/application-info.html"
+                  href="https://langara.ca/programs-courses/fine-arts-diploma"
                   target="_blank"
                   className={styles.footerApplyLink}
                 >
